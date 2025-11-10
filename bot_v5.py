@@ -200,4 +200,5 @@ async def on_ready():
     print(f"[BOT PRÊT] {bot.user} - v5 IA Prédictive - {datetime.now().strftime('%d/%m/%Y %H:%M')}")
 
 # === TON TOKEN ICI ===
-bot.run("MTQzNzUzMDEwMDM3MDUwOTkzNg.G_ymvY.HWT0nw2M0p9Z37VV-1aT3RvxvAnL4aEh9orscs")
+import os
+bot.run(os.getenv("MTQzNzUzMDEwMDM3MDUwOTkzNg.GE2udL.tDhod6eR3__ain3Be2xMR_3BIQVB4SY_eyVO3Y"))
