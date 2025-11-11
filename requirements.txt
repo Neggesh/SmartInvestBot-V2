@@ -1,6 +1,2 @@
 discord.py
 yfinance
-pandas
-numpy
-scikit-learn
-tensorflow
